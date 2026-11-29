@@ -31,8 +31,6 @@ I help teams stuck with:
 | Project | Problem | Result | Links |
 | :--- | :--- | :--- | :--- |
 | **Logistics Tracking** | Map lag 30s on warehouse tablets | 30s → <1s | [Demo](https://www.dedikusniadi.my.id/) · [Code](./logistics-tracking-mock) |
-| **Enterprise Table** | 50k rows, 5fps, 8s first paint | <2s, 60fps | [Demo](https://www.dedikusniadi.my.id/) · [Code](./enterprise-table-virtualization) |
-| **Design Tokens + A11y** | 30% support tickets, inconsistent UI | A11y 62 → 95 | [Demo](https://www.dedikusniadi.my.id/) · [Code](./design-tokens-a11y-system) |
 | **SentinelPay** | Balance editable = impossible to audit | Double-entry ledger, balance always derived | [Demo](https://www.dedikusniadi.my.id/) · [Code](./sentinelpay) |
 
 ---
