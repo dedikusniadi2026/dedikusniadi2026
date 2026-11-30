@@ -8,7 +8,7 @@ From API to UI — without rewriting everything.
 **Core:** React / Next.js / TypeScript / Web Performance / Zustand
 
 📍 Bandung → Open Remote | 🚀 Available Immediately
-🔗 Portfolio: https://www.dedikusniadi.my.id/ | LinkedIn: https://www.linkedin.com/in/dedi-kusniadi | ✉️ dedikusniadi.bisnis@gmail.com
+🔗 Portfolio: https://www.dedikusniadi.my.id/ | LinkedIn: https://www.linkedin.com/in/dedi-kusniadi | ✉ dedikusniadi.bisnis@gmail.com
 
 ---
 
@@ -34,25 +34,29 @@ I help teams stuck with:
 ### 🚀 Featured Work — Clickable Proof
 
 > Enterprise code is private under NDA and lives in the company's GitLab.
-> Below are personal rebuilds I own and can demo. No company code is shared here.
+> Below are personal projects I own and can demo. No company code is shared here.
 
 | Project | Problem | Result | Links |
 | --- | --- | --- | --- |
 | **Logistics Tracking** | Map lag 30s on warehouse tablets | 30s → <1s | [Demo](https://www.dedikusniadi.my.id/) · [FE Code](https://github.com/dedikusniadi2026/logistics-tracking-fe) · [BE Code](https://github.com/dedikusniadi2026/logistics-tracking-be) |
-| **SentinelPay** | Balance editable = impossible to audit | Double-entry ledger, balance always derived | [Demo](https://www.dedikusniadi.my.id/) · Code on request |
+| **SentinelPay** | Balance editable = impossible to audit | Double-entry ledger, balance always derived | [Demo](https://www.dedikusniadi.my.id/) · [Code](https://github.com/dedikusniadi2026/SentinelPay-) |
 
 **SentinelPay** is my personal R&D, not company work.
-IDR & USD wallets, transfers, and readable history where every movement posts to an append-only double-entry journal.
+IDR & USD wallets, transfers, and readable history where every movement posts to an append-only double-entry journal, so balance is always derived — never edited. Public code, OWASP Top 10 hardened.
 
 **How to review Logistics in 30 seconds:**
 FE: `src/store/trackingStore.ts` → `src/modules/tracking/useTrackingSocket.ts` → `src/modules/map/MapView.tsx`
 BE: `src/tracking/tracking.gateway.ts` → `src/parcels/parcels.service.ts`
 
+**How to review SentinelPay in 30 seconds:**
+API: `apps/api/src/ledger/` → `apps/api/src/transactions/` → `apps/api/src/auth/`
+Web: `apps/web/src/features/wallets/` → `apps/web/src/features/transactions/`
+
 ---
 
 ### 🛠 Stack
 
-`React` `Next.js` `TypeScript` `Zustand` `Tailwind` `Leaflet` `WebSocket` `Web Workers` `Go` `PostgreSQL` `Vue` `Angular`
+`React` `Next.js` `TypeScript` `Zustand` `Tailwind` `Leaflet` `WebSocket` `Web Workers` `NestJS` `PostgreSQL` `Redis` `Docker` `Go` `Angular`
 
 ---
 
