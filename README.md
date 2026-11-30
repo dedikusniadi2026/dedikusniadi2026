@@ -1,6 +1,6 @@
 # Dedi Kusniadi — Senior Frontend Engineer
 
-**13+ Years in Software Dev | 6+ Years Focus Frontend | Ex-Axiata Digital Labs (Aug 2023 - Mar 2026)**
+**13+ Years in Software Dev | 6+ Years Focus Frontend | Ex-Axiata Digital Labs (Aug 2020 - Mar 2026)**
 
 I fix slow, heavy dashboards that block operations at national scale.
 From API to UI — without rewriting everything.
